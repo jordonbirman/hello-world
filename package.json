@@ -1,0 +1,9 @@
+{
+  "name": "moonbase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The software to power Newt's #MoonBase: a lunar colony game with no dependencies.",
+  "scripts": {
+    "test": "node --test test/engine.test.js"
+  }
+}
