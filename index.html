@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoonBase</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23b9b4a8'/><circle cx='11' cy='11' r='4' fill='%238d887d'/><circle cx='21' cy='20' r='5' fill='%238d887d'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>MoonBase</h1>
+  <div class="goal">
+    <div class="goal-text"><span><b id="pop">100</b> of 13,000 residents</span><span id="housing"></span></div>
+    <div class="track"><i id="popbar"></i></div>
+  </div>
+  <div class="clock"><b id="day">Day 0</b><span id="sun"></span></div>
+  <div class="speed" role="group" aria-label="Game speed">
+    <button data-speed="0">Pause</button><button data-speed="1">1×</button><button data-speed="2">2×</button><button data-speed="4">4×</button>
+  </div>
+  <button id="menu">Menu</button>
+</header>
+
+<ul id="resources" aria-label="Resources"></ul>
+
+<main>
+  <div id="stage">
+    <canvas id="map" tabindex="0" role="application" aria-label="Base map. Arrow keys move the cursor, Enter builds or selects."></canvas>
+    <p id="hint" role="status"></p>
+  </div>
+  <aside>
+    <section id="inspector" aria-live="polite"></section>
+    <section id="night"></section>
+    <section class="log"><h2>Log</h2><ol id="log" aria-live="polite"></ol></section>
+  </aside>
+</main>
+
+<nav id="palette" aria-label="Buildings"></nav>
+
+<dialog id="dialog"><div id="dialog-body"></div></dialog>
+
+<script src="src/engine.js"></script>
+<script src="src/render.js"></script>
+<script src="src/ui.js"></script>
+</body>
+</html>
